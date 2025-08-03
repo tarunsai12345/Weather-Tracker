@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <div class="weather-box">
+            <img src="https://res.cloudinary.com/dnzj39t4r/image/upload/v1754215100/12f72237-f2c0-4df4-8791-0027eaa4d2f9_removalai_preview_e27vf3.png" alt="" style="width: 60px; height: 60px; display: block; margin: 0 auto 10px;" />
+            <input type="text" id="cityInput" placeholder="Enter city name" />
+            <button id="searchBtn">Search</button>
+            <div class="weather-info" id="weatherInfo"></div>
+            <div class="controls">
+                <button id="toggleUnit">Toggle °C/°F</button>
+                <button id="toggleTheme">Toggle Theme</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
